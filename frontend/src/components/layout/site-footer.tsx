@@ -22,6 +22,15 @@ export function SiteFooter() {
                 </Link>
               </li>
             ))}
+            <li>
+              <a
+                href="/politicas-arkanoid.pdf"
+                download
+                className="text-muted-foreground transition-colors hover:text-foreground"
+              >
+                Descargar políticas de prueba (PDF)
+              </a>
+            </li>
           </ul>
         </nav>
         <div className="space-y-2 text-sm text-muted-foreground">
